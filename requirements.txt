@@ -1,0 +1,16 @@
+# Core Framework
+streamlit==1.39.0
+python-dotenv==1.0.1
+
+# LLM & AI
+groq==0.11.0
+
+# Speech Processing
+edge-tts==7.0.2
+
+# Audio Processing (optional, for advanced features)
+numpy==1.26.4
+wave
+
+# PDF Processing (if needed)
+PyPDF2==3.0.1
